@@ -1,0 +1,65 @@
+
+OneScreen
+AI Engineer Intern (Automation & Systems)
+OneScreen · Islamabad · via JobLeads
+5 days ago
+Rs 400K–Rs 700K a year
+Full-time
+Apply on JobLeads
+Apply on BeBee
+Apply on Talent.com
+Apply on AI Search
+Apply on Jobrapido.com
+Job description
+• Full-time
+Company Description
+
+OneScreen is on a mission to revolutionize educational technology with a range of hardware and software solutions. We have experienced rapid growth in the last few years and are on the verge of expanding our product lines and exploring opportunities in new markets. OneScreen collaborates with various partners to provide customers with seamless and robust solutions.
+Job Description
+
+Position Overview
+
+Key Responsibilities
+Workflow Architecture:
+• Design, develop, and maintain complex automation pipelines using n8n to streamline business processes across sales, customer support, and operations.
+AI Agent Deployment:
+• Engineer production-grade AI agents. Implement sophisticated tool-calling logic and reasoning capabilities to automate multi-step tasks.
+System Integration:
+• Orchestrate seamless data flow between AI systems and core enterprise platforms, including CRMs, SQL databases, and third-party APIs.
+Prompt Engineering & Optimization:
+• Develop and refine prompt strategies to ensure consistent, structured, and reliable outputs from LLMs.
+Performance Engineering:
+• Monitor workflow latency, reliability, and cost efficiency.
+Custom Development:
+Qualifications
+
+Automation Platforms: Candidates must demonstrate experience building state-aware, looping, and workflows.
+
+AI & LLMs: Demonstrated experience integrating LLMs (OpenAI, Anthropic, Gemini) via API. Understanding of context windows, token management, and temperature settings.
+
+API Architecture: Deep understanding of RESTful services, webhooks, JSON data structures, and authentication standards (OAuth, Bearer Tokens).
+
+Database Management: Experience with SQL (PostgreSQL, MySQL) and an understanding of data modeling.
+Preferred Qualifications
+
+Advanced AI Orchestration: Experience with frameworks such as LangChain or LangGraph.
+
+Retrieval-Augmented Generation (RAG): Knowledge of vector databases (Pinecone, Supabase, FAISS) and embedding strategies.
+
+Data Engineering: Experience with Python for data pipelines or ETL processes.
+
+The successful candidate will operate within the following technical environment:
+
+AI Models: OpenAI API, Anthropic API, Custom offline models
+
+Scripting: TypeScript, Node.js, Python
+
+Integration: REST APIs, GraphQL, Webhooks
+Additional Information
+
+Internship Timing: 8 pm to 5 am PKT
+
+Please note that this is a three-month Paid internship only.
+
+By clicking the link above or any third-party link within this posting, you are leaving this site and going to a third-party website where the third-party website's terms and privacy policy apply
+Report this listing
